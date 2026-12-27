@@ -1,4 +1,3 @@
-cat << 'EOF' > .gitignore
 # Python
 __pycache__/
 *.py[cod]
@@ -7,8 +6,11 @@ venv/
 .venv/
 env/
 
+# Local database
+shortlink.db
+*.db
+
 # Secrets & OS
 .env
 *.env
 .DS_Store
-EOF

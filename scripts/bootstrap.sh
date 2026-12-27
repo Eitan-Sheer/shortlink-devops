@@ -44,7 +44,7 @@ create_user() {
 fetch_code() {
   if [[ -d "$APP_DIR/src/.git" ]]; then
     log "updating repository"
-    git -C "$APP_DIR/src" pull --ff-only
+    git -c safe.directory="$APP_DIR/src" -C "$APP_DIR/src" pull --ff-only
   else
     log "cloning repository"
     git clone "$REPO_URL" "$APP_DIR/src"
